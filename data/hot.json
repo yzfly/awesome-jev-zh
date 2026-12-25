@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "repos": {
     "NandhaKishorM/laya": {
-      "stars": 36495,
+      "stars": 36508,
       "first_seen": "2026-09-24"
     },
     "browser-use/jev-ultrafast": {
-      "stars": 25115,
+      "stars": 25118,
       "first_seen": "2026-09-18"
     },
     "jaredpalmer/kev": {
-      "stars": 10950,
+      "stars": 10966,
       "first_seen": "2026-09-19"
     },
     "jev-chat/jev-chat-jarvis": {
-      "stars": 8723,
+      "stars": 8733,
       "first_seen": "2026-09-22"
     },
     "tamaratran/fast-jev-compaction": {
-      "stars": 8074,
+      "stars": 8075,
       "first_seen": "2026-09-18"
     },
     "TheoLeeCJ/SemIf-OpenJev": {
-      "stars": 5049,
+      "stars": 5050,
       "first_seen": "2026-09-24"
     },
     "dzhng/jevgrep": {
@@ -30,15 +30,15 @@
       "first_seen": "2026-09-27"
     },
     "Contrastive-LM/CLM": {
-      "stars": 3292,
+      "stars": 3293,
       "first_seen": "2026-10-13"
     },
     "jarrodwatts/jev-trader": {
-      "stars": 3183,
+      "stars": 3184,
       "first_seen": "2026-09-18"
     },
     "yibie/awesome-jev": {
-      "stars": 2702,
+      "stars": 2703,
       "first_seen": "2026-09-18"
     },
     "TianyuCodings/NanoJev": {
@@ -46,11 +46,11 @@
       "first_seen": "2026-09-18"
     },
     "nokia-applied-research/AnyJev": {
-      "stars": 1748,
+      "stars": 1749,
       "first_seen": "2026-09-22"
     },
     "ollaya-dev/ollaya": {
-      "stars": 1540,
+      "stars": 1542,
       "first_seen": "2026-09-26"
     },
     "kerpopule/hermes-jev-skills": {
@@ -62,7 +62,7 @@
       "first_seen": "2026-09-18"
     },
     "vinnylarouge/jevlike": {
-      "stars": 1374,
+      "stars": 1375,
       "first_seen": "2026-09-18"
     },
     "awlevin/typesafe-computer-use": {
@@ -70,15 +70,15 @@
       "first_seen": "2026-09-18"
     },
     "Tencent/WePocketModel": {
-      "stars": 1333,
+      "stars": 1301,
       "first_seen": "2026-11-25"
     },
     "receptron/laya": {
-      "stars": 1144,
+      "stars": 1145,
       "first_seen": "2026-09-21"
     },
     "AgriciDaniel/jev-seo": {
-      "stars": 1137,
+      "stars": 1138,
       "first_seen": "2026-09-23"
     },
     "heyjunpenn/awesome-jev": {
@@ -86,7 +86,7 @@
       "first_seen": "2026-09-20"
     },
     "wy-coliney/jev-browser-use": {
-      "stars": 1103,
+      "stars": 1101,
       "first_seen": "2026-09-19"
     },
     "anishfn/shapeshift": {
@@ -94,7 +94,7 @@
       "first_seen": "2026-09-24"
     },
     "Mapika/decider": {
-      "stars": 1045,
+      "stars": 1044,
       "first_seen": "2026-09-18"
     },
     "Rizzo-AI-Academy/rizzo-flow": {
@@ -106,15 +106,15 @@
       "first_seen": "2026-09-23"
     },
     "Valen-Team/Valen": {
-      "stars": 962,
+      "stars": 964,
       "first_seen": "2026-10-20"
     },
     "mode-io/vllm-jev": {
-      "stars": 961,
+      "stars": 960,
       "first_seen": "2026-09-26"
     },
     "jev-chat/jev-chat-windows": {
-      "stars": 923,
+      "stars": 924,
       "first_seen": "2026-09-22"
     },
     "thruwire/foreman": {
@@ -126,11 +126,11 @@
       "first_seen": "2026-09-20"
     },
     "razorback16/openjev": {
-      "stars": 820,
+      "stars": 821,
       "first_seen": "2026-09-19"
     },
     "AnotiaWang/awesome-decision-models": {
-      "stars": 798,
+      "stars": 800,
       "first_seen": "2026-10-03"
     },
     "extend-hq/jevbox": {
@@ -158,20 +158,20 @@
       "first_seen": "2026-09-18"
     },
     "featherless-ai/simple-jev": {
-      "stars": 666,
+      "stars": 667,
       "first_seen": "2026-09-19"
     },
     "Sac-Y/Jev-cu": {
       "stars": 638,
       "first_seen": "2026-09-20"
     },
-    "qybaihe/mu": {
-      "stars": 633,
-      "first_seen": "2026-10-06"
-    },
     "OmniJev/Flide": {
-      "stars": 629,
+      "stars": 632,
       "first_seen": "2026-11-10"
+    },
+    "qybaihe/mu": {
+      "stars": 632,
+      "first_seen": "2026-10-06"
     },
     "AbdelStark/awesome-typesafe-jev": {
       "stars": 626,
@@ -186,11 +186,11 @@
       "first_seen": "2026-09-21"
     },
     "jkudish/jev-mcp": {
-      "stars": 608,
+      "stars": 609,
       "first_seen": "2026-09-18"
     },
     "cobanov/awesome-jev": {
-      "stars": 604,
+      "stars": 605,
       "first_seen": "2026-09-19"
     },
     "taeold/djev-run": {
@@ -202,7 +202,7 @@
       "first_seen": "2026-09-18"
     },
     "jerryjliu/docjev": {
-      "stars": 568,
+      "stars": 569,
       "first_seen": "2026-09-21"
     },
     "jev-chat/jev-chat-jarvis-mac": {
@@ -210,15 +210,15 @@
       "first_seen": "2026-09-23"
     },
     "v-modal/awesome-jev-tools": {
-      "stars": 538,
+      "stars": 539,
       "first_seen": "2026-09-20"
     },
     "TianyuCodings/JevHarness": {
-      "stars": 538,
+      "stars": 537,
       "first_seen": "2026-09-22"
     },
     "walidboulanouar/awesome-jev-use-cases": {
-      "stars": 534,
+      "stars": 535,
       "first_seen": "2026-09-20"
     },
     "kyotofin/tax-doc-classifier": {
@@ -278,20 +278,20 @@
       "first_seen": "2026-09-18"
     },
     "malevrigns/agent-jev": {
-      "stars": 377,
+      "stars": 378,
       "first_seen": "2026-09-23"
     },
     "Carol-lyh/Jeveration": {
-      "stars": 372,
+      "stars": 374,
       "first_seen": "2026-11-21"
+    },
+    "QwenAudio/Qwen-Audio-Jev": {
+      "stars": 370,
+      "first_seen": "2026-12-04"
     },
     "fstandhartinger/jevbench": {
       "stars": 370,
       "first_seen": "2026-09-21"
-    },
-    "QwenAudio/Qwen-Audio-Jev": {
-      "stars": 369,
-      "first_seen": "2026-12-04"
     },
     "itsmostafa/system-one-connector": {
       "stars": 368,
@@ -318,19 +318,19 @@
       "first_seen": "2026-09-18"
     },
     "OmniJev/OneJev": {
-      "stars": 336,
+      "stars": 338,
       "first_seen": "2026-09-30"
     },
     "MCG-NJU/VideoJev": {
-      "stars": 335,
+      "stars": 337,
       "first_seen": "2026-10-15"
     },
     "jiwidi/jiwo": {
-      "stars": 333,
+      "stars": 336,
       "first_seen": "2026-10-13"
     },
     "vinilana/jev-gateway": {
-      "stars": 326,
+      "stars": 327,
       "first_seen": "2026-09-19"
     },
     "sutro-sh/jev-align": {
@@ -350,11 +350,11 @@
       "first_seen": "2026-12-10"
     },
     "MiaoWuNYA/rikkahub-sillytavern-android": {
-      "stars": 312,
+      "stars": 313,
       "first_seen": "2026-09-23"
     },
     "RomanSlack/jev-drone": {
-      "stars": 307,
+      "stars": 308,
       "first_seen": "2026-09-18"
     },
     "Heman10x-NGU/openJev-verdict-2.0": {
@@ -362,7 +362,7 @@
       "first_seen": "2026-09-20"
     },
     "libingzheren/Jev-Mem": {
-      "stars": 301,
+      "stars": 302,
       "first_seen": "2026-09-22"
     },
     "kitze/skillbox": {
@@ -370,7 +370,7 @@
       "first_seen": "2026-09-18"
     },
     "flaviomartil/herdr-jev": {
-      "stars": 288,
+      "stars": 289,
       "first_seen": "2026-12-06"
     },
     "monteduro/killmyidea": {
@@ -398,11 +398,11 @@
       "first_seen": "2026-09-18"
     },
     "native-bond-lab/Jev-Interaction": {
-      "stars": 262,
+      "stars": 263,
       "first_seen": "2026-11-17"
     },
     "socai-io/jev-social": {
-      "stars": 249,
+      "stars": 251,
       "first_seen": "2026-09-20"
     },
     "Amal-David/awesome-jev": {
@@ -414,16 +414,16 @@
       "first_seen": "2026-09-23"
     },
     "Sheltercosmo/jev4pg": {
-      "stars": 246,
+      "stars": 245,
       "first_seen": "2026-10-05"
+    },
+    "brainstormity/Jev-X-Sentiment-Analysis": {
+      "stars": 244,
+      "first_seen": "2026-09-20"
     },
     "standardagents/jevpilot": {
       "stars": 243,
       "first_seen": "2026-09-18"
-    },
-    "brainstormity/Jev-X-Sentiment-Analysis": {
-      "stars": 243,
-      "first_seen": "2026-09-20"
     },
     "agent-labs-dev/fastbrowse": {
       "stars": 240,
@@ -453,16 +453,20 @@
       "stars": 213,
       "first_seen": "2026-09-19"
     },
+    "agentex-ai/SonicDecision": {
+      "stars": 212,
+      "first_seen": "2026-12-25"
+    },
     "DevMortimer/pi-warden": {
       "stars": 208,
       "first_seen": "2026-09-18"
     },
     "adventists-ai/duplexjev": {
-      "stars": 201,
+      "stars": 203,
       "first_seen": "2026-10-28"
     },
     "HarnessRouter/SystemOneHarness": {
-      "stars": 199,
+      "stars": 200,
       "first_seen": "2026-09-21"
     },
     "ryana/jevify": {
@@ -478,11 +482,11 @@
       "first_seen": "2026-09-30"
     },
     "valentynkit/awesome-jev-typesafe": {
-      "stars": 191,
+      "stars": 190,
       "first_seen": "2026-09-19"
     },
     "artemnovitckii/creator-lab": {
-      "stars": 189,
+      "stars": 190,
       "first_seen": "2026-09-26"
     },
     "SiliconLabAI/OpenJev": {
@@ -506,7 +510,7 @@
       "first_seen": "2026-09-23"
     },
     "allebee/jevk5": {
-      "stars": 175,
+      "stars": 176,
       "first_seen": "2026-09-24"
     },
     "dealerdefi/Jevmind": {
@@ -546,7 +550,7 @@
       "first_seen": "2026-10-24"
     },
     "leepokai/jev-guard": {
-      "stars": 162,
+      "stars": 163,
       "first_seen": "2026-09-19"
     },
     "aaddrick/building-with-typesafe-jev": {
@@ -601,6 +605,10 @@
       "stars": 143,
       "first_seen": "2026-09-19"
     },
+    "Ying-Kai-Liao/jev-browser": {
+      "stars": 140,
+      "first_seen": "2026-09-18"
+    },
     "christianmat/jev-pokemon": {
       "stars": 140,
       "first_seen": "2026-09-26"
@@ -609,13 +617,13 @@
       "stars": 140,
       "first_seen": "2026-09-22"
     },
-    "Ying-Kai-Liao/jev-browser": {
-      "stars": 139,
-      "first_seen": "2026-09-18"
-    },
     "Promethe-us/awesome-jev": {
       "stars": 138,
       "first_seen": "2026-09-21"
+    },
+    "bigai-nlco/Doppio": {
+      "stars": 138,
+      "first_seen": "2026-12-18"
     },
     "qkal/Canny": {
       "stars": 137,
@@ -625,40 +633,28 @@
       "stars": 137,
       "first_seen": "2026-09-18"
     },
-    "bigai-nlco/Doppio": {
-      "stars": 137,
-      "first_seen": "2026-12-18"
-    },
     "denis-pplx/autojev": {
       "stars": 136,
       "first_seen": "2026-09-25"
+    },
+    "peterfriese/system-one-foundation-models": {
+      "stars": 136,
+      "first_seen": "2026-09-30"
+    },
+    "apolinario/decision-index": {
+      "stars": 136,
+      "first_seen": "2026-10-16"
     },
     "savka777/jev-use": {
       "stars": 135,
       "first_seen": "2026-09-20"
     },
-    "peterfriese/system-one-foundation-models": {
-      "stars": 135,
-      "first_seen": "2026-09-30"
-    },
-    "apolinario/decision-index": {
-      "stars": 135,
-      "first_seen": "2026-10-16"
-    },
-    "henryklunaris/hey-jev": {
-      "stars": 134,
-      "first_seen": "2026-09-28"
-    },
-    "Futureppo/typesafe_register": {
-      "stars": 132,
-      "first_seen": "2026-09-22"
-    },
     "strands-labs/strands-decider": {
-      "stars": 1390,
+      "stars": 1389,
       "first_seen": "2026-10-02"
     },
     "om-ai-lab/VLX-Decide": {
-      "stars": 448,
+      "stars": 468,
       "first_seen": "2026-12-09"
     },
     "brianbell-x/codehygiene": {
@@ -685,6 +681,10 @@
       "stars": 130,
       "first_seen": "2026-09-20"
     },
+    "lawrence3699/jev-style": {
+      "stars": 130,
+      "first_seen": "2026-11-05"
+    },
     "codegirl-007/jevlint": {
       "stars": 129,
       "first_seen": "2026-10-03"
@@ -693,21 +693,17 @@
       "stars": 128,
       "first_seen": "2026-09-22"
     },
-    "lawrence3699/jev-style": {
-      "stars": 128,
-      "first_seen": "2026-11-05"
-    },
     "w3cj/jev-chat": {
       "stars": 127,
       "first_seen": "2026-09-19"
     },
+    "slavabars/decision-cascade": {
+      "stars": 122,
+      "first_seen": "2026-12-13"
+    },
     "angel291592/dsh-myintent": {
       "stars": 122,
       "first_seen": "2026-12-19"
-    },
-    "slavabars/decision-cascade": {
-      "stars": 121,
-      "first_seen": "2026-12-13"
     },
     "AppitStudio/awesome-jev": {
       "stars": 120,
@@ -734,7 +730,7 @@
       "first_seen": "2026-09-20"
     },
     "visitworld123/Awesome-Robot-Use-Agent": {
-      "stars": 116,
+      "stars": 117,
       "first_seen": "2026-11-10"
     },
     "1Panel-dev/laya-server": {
@@ -774,12 +770,16 @@
       "first_seen": "2026-09-18"
     },
     "PerryLink/jevcore": {
-      "stars": 93,
+      "stars": 92,
       "first_seen": "2026-09-22"
     },
     "ruyianry/JevGym": {
       "stars": 89,
       "first_seen": "2026-09-27"
+    },
+    "BudEcosystem/Bud-Decision-Studio": {
+      "stars": 83,
+      "first_seen": "2026-10-07"
     },
     "IAmUnbounded/save-token-jev-clean": {
       "stars": 83,
@@ -788,10 +788,6 @@
     "kydlikebtc/awesome-jev": {
       "stars": 82,
       "first_seen": "2026-09-23"
-    },
-    "BudEcosystem/Bud-Decision-Studio": {
-      "stars": 82,
-      "first_seen": "2026-10-07"
     },
     "ikermoel/open-alternative-jev": {
       "stars": 81,
@@ -837,8 +833,16 @@
       "stars": 74,
       "first_seen": "2026-09-21"
     },
+    "henryklunaris/hey-jev": {
+      "stars": 134,
+      "first_seen": "2026-09-28"
+    },
+    "Futureppo/typesafe_register": {
+      "stars": 132,
+      "first_seen": "2026-09-22"
+    },
     "rehan-remade/open-annie": {
-      "stars": 131,
+      "stars": 132,
       "first_seen": "2026-12-18"
     },
     "nidhi-singh02/agent-router": {
@@ -886,15 +890,15 @@
       "first_seen": "2026-12-16"
     },
     "typesafe-ai/skills": {
-      "stars": 2956,
+      "stars": 2955,
       "first_seen": "2026-09-18"
     },
     "typesafe-ai/system-one-adapter-python": {
-      "stars": 413,
+      "stars": 412,
       "first_seen": "2026-09-18"
     },
     "typesafe-ai/typesafe-sdk-python": {
-      "stars": 323,
+      "stars": 321,
       "first_seen": "2026-09-18"
     },
     "typesafe-ai/typesafe-sdk-js": {
